@@ -18,9 +18,9 @@ import { Input } from "@/components/ui/input";
 import {
   DropdownMenu,
   DropdownMenuContent,
-  DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import ImageToText from "@/components/home/imageToText";
+import TextToText from "@/components/home/textToText";
 
 export function Project() {
   const [text, setText] = useState("");
@@ -45,7 +45,7 @@ export function Project() {
         AI tools
       </h5>
 
-      <div className="flex w-[580px] h-fit max-w-sm flex-col gap-6 ml-100 mt-50">
+      <div className="flex w-[580px] h-fit max-w-sm flex-col gap-6 ml-100 mt-20">
         <Tabs defaultValue="Image analysis">
           <TabsList>
             <TabsTrigger value="Image analysis">Image analysis</TabsTrigger>
@@ -58,10 +58,9 @@ export function Project() {
           <TabsContent value="Image analysis" className="w-[580px]">
             <ImageToText />
           </TabsContent>
-          <TabsContent
-            value="ingredient recognition"
-            className="w-[580px]"
-          ></TabsContent>
+          <TabsContent value="ingredient recognition" className="w-[580px]">
+            <TextToText />
+          </TabsContent>
           <TabsContent
             value="Image creator"
             className="w-[580px]"
